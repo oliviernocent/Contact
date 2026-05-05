@@ -1,6 +1,6 @@
 # Contact
 
-As you step in front of the Kinect sensor, you become a friendly alien that has to reproduce a sound sequence with codified gestures.
+As you step in front of the Kinect sensor, you become a friendly alien who has to reproduce a sound sequence with codified gestures.
 
 ![](screenshots/splashscreen.png)
 
@@ -18,7 +18,7 @@ Since all the *aliens* are in place, press `[SPACE]` to play the sound sequence.
 
 Press `[P]` to play it again...
 
-Press `[SPACE]` to toggle to the *playground* mode and go to the next level after the congratulations message.
+Press `[SPACE]` to toggle to the *playground* mode or go to the next level after the congratulations message.
 
 ![](screenshots/tracking.png)
 
